@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉmoFolio - Mon journal émotionnel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+        }
+        .emotion-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        #vanta-background {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Vanta.js Background -->
+    <div id="vanta-background"></div>
+
+    <!-- Navigation -->
+    <nav class="relative z-10 bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i data-feather="heart" class="h-8 w-8 text-red-600"></i>
+                        <span class="ml-2 text-xl font-bold text-red-600">ÉmoFolio</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#" class="text-red-600 font-medium px-3 py-2">Accueil</a>
+                    <a href="maison.html" class="text-gray-600 hover:text-red-600 px-3 py-2">Maison</a>
+                    <a href="famille.html" class="text-gray-600 hover:text-red-600 px-3 py-2">Famille</a>
+                    <a href="epitech.html" class="text-gray-600 hover:text-red-600 px-3 py-2">Epitech</a>
+                    <a href="amour.html" class="text-gray-600 hover:text-red-600 px-3 py-2">Amour</a>
+                    <a href="relations.html" class="text-gray-600 hover:text-red-600 px-3 py-2">Relations amicales</a>
+                    <a href="imaginaire.html" class="text-gray-600 hover:text-red-600 px-3 py-2">Imaginaire</a>
+                    <a href="avenir.html" class="text-gray-600 hover:text-red-600 px-3 py-2">Avenir</a>
+                </div>
+                <div class="flex items-center">
+                    <button class="p-2 text-gray-600 hover:text-red-600">
+                        <i data-feather="settings"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative hero-gradient text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="relative z-10 pb-16 pt-48 px-4 sm:px-6 lg:px-8">
+                <div class="max-w-md mx-auto text-center sm:max-w-3xl">
+                    <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
+                        Mon journal émotionnel personnel
+                    </h1>
+                    <p class="mt-6 text-xl text-red-100">
+                        Exprime tes émotions et apprends à mieux te comprendre.
+                    </p>
+                    <div class="mt-10 sm:flex sm:justify-center space-x-4">
+                        <a href="#" class="px-6 py-3 border border-transparent text-base font-medium rounded-md text-red-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-8">
+                            <i data-feather="heart" class="inline mr-2"></i>Écrire une émotion
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Emotional Overview -->
+    <div class="py-12 bg-white relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-red-600 font-semibold tracking-wide uppercase">Aperçu du mois</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Mon bilan émotionnel
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="grid grid-cols-1 gap-8 sm:grid-cols-3">
+                    <!-- Positives -->
+                    <div class="emotion-card bg-white p-6 rounded-lg shadow-md border border-gray-100">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-green-500 rounded-md p-3 text-white">
+                                <i data-feather="smile"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900">Émotions positives</h3>
+                                <p class="mt-2 text-2xl font-bold text-gray-900">12</p>
+                                <p class="mt-1 text-sm text-green-500">
+                                    <i data-feather="trending-up" class="inline mr-1"></i> +3 depuis la semaine dernière
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Neutres -->
+                    <div class="emotion-card bg-white p-6 rounded-lg shadow-md border border-gray-100">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-yellow-400 rounded-md p-3 text-white">
+                                <i data-feather="meh"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900">Émotions neutres</h3>
+                                <p class="mt-2 text-2xl font-bold text-gray-900">5</p>
+                                <p class="mt-1 text-sm text-gray-500">
+                                    Journées stables et calmes
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Négatives -->
+                    <div class="emotion-card bg-white p-6 rounded-lg shadow-md border border-gray-100">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-red-500 rounded-md p-3 text-white">
+                                <i data-feather="frown"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900">Émotions négatives</h3>
+                                <p class="mt-2 text-2xl font-bold text-gray-900">8</p>
+                                <p class="mt-1 text-sm text-red-500">
+                                    <i data-feather="alert-triangle" class="inline mr-1"></i> Tente de te reposer davantage
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Emotions -->
+    <div class="bg-red-50 py-12 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Dernières émotions enregistrées
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Suivi de tes ressentis récents
+                </p>
+            </div>
+
+            <div class="mt-10 bg-white shadow overflow-hidden sm:rounded-lg">
+                <ul class="divide-y divide-gray-200">
+                    <li class="px-6 py-4 hover:bg-red-50 transition-colors">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-green-100 rounded-md p-3 text-green-600">
+                                <i data-feather="sun"></i>
+                            </div>
+                            <div class="ml-4 flex-1">
+                                <div class="flex items-center justify-between">
+                                    <h3 class="text-sm font-medium text-gray-900">Promenade apaisante</h3>
+                                    <p class="text-sm font-bold text-green-500">Positive</p>
+                                </div>
+                                <p class="mt-1 text-sm text-gray-500">
+                                    <span class="text-gray-400">2 nov 2025</span> • Calme et gratitude
+                                </p>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="px-6 py-4 hover:bg-red-50 transition-colors">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-red-100 rounded-md p-3 text-red-600">
+                                <i data-feather="cloud-rain"></i>
+                            </div>
+                            <div class="ml-4 flex-1">
+                                <div class="flex items-center justify-between">
+                                    <h3 class="text-sm font-medium text-gray-900">Petite dispute</h3>
+                                    <p class="text-sm font-bold text-red-500">Négative</p>
+                                </div>
+                                <p class="mt-1 text-sm text-gray-500">
+                                    <span class="text-gray-400">1 nov 2025</span> • Tension mais vite apaisée
+                                </p>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="px-6 py-4 bg-gray-50 text-right">
+                    <a href="#" class="text-sm font-medium text-red-600 hover:text-red-700">
+                        Voir toutes les émotions <i data-feather="arrow-right" class="inline ml-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Emotional Goals -->
+    <div class="py-12 bg-white relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-red-600 font-semibold tracking-wide uppercase">Objectifs</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Mes objectifs émotionnels
+                </p>
+                <p class="mt-3 max-w-2xl text-xl text-gray-500 sm:mt-4">
+                    Suivi de ton bien-être et de ton équilibre intérieur
+                </p>
+            </div>
+
+            <div class="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-2">
+                <div class="emotion-card bg-white p-6 rounded-lg shadow-md border border-gray-100">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 bg-red-500 rounded-md p-3 text-white">
+                            <i data-feather="heart"></i>
+                        </div>
+                        <div class="ml-4 flex-1">
+                            <h3 class="text-lg leading-6 font-medium text-gray-900">Rester positif pendant une semaine</h3>
+                            <div class="mt-4">
+                                <div class="flex justify-between text-sm text-gray-500">
+                                    <span>4 jours atteints</span>
+                                    <span>7 jours</span>
+                                </div>
+                                <div class="mt-2 w-full bg-gray-200 rounded-full h-2.5">
+                                    <div class="bg-red-600 h-2.5 rounded-full" style="width: 57%"></div>
+                                </div>
+                                <p class="mt-2 text-sm text-gray-500">
+                                    <i data-feather="calendar" class="inline mr-1"></i> Objectif en cours
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="emotion-card bg-white p-6 rounded-lg shadow-md border border-gray-100">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 bg-yellow-500 rounded-md p-3 text-white">
+                            <i data-feather="feather"></i>
+                        </div>
+                        <div class="ml-4 flex-1">
+                            <h3 class="text-lg leading-6 font-medium text-gray-900">Exprimer mes émotions librement</h3>
+                            <div class="mt-4">
+                                <div class="flex justify-between text-sm text-gray-500">
+                                    <span>Progression : 70%</span>
+                                    <span>Objectif : décembre 2025</span>
+                                </div>
+                                <div class="mt-2 w-full bg-gray-200 rounded-full h-2.5">
+                                    <div class="bg-yellow-500 h-2.5 rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 relative z-10">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-500 tracking-wider uppercase">Navigation</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-gray-600 hover:text-red-600">Accueil</a></li>
+                        <li><a href="maison.html" class="text-base text-gray-600 hover:text-red-600">Maison</a></li>
+                        <li><a href="famille.html" class="text-base text-gray-600 hover:text-red-600">Famille</a></li>
+                        <li><a href="epitech.html" class="text-base text-gray-600 hover:text-red-600">Epitech</a></li>
+                        <li><a href="amour.html" class="text-base text-gray-600 hover:text-red-600">Amour</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-500 tracking-wider uppercase">Ressources</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-gray-600 hover:text-red-600">Aide</a></li>
+                        <li><a href="#" class="text-base text-gray-600 hover:text-red-600">Statistiques</a></li>
+                        <li><a href="#" class="text-base text-gray-600 hover:text-red-600">Exports</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-500 tracking-wider uppercase">À propos</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-gray-600 hover:text-red-600">Contact</a></li>
+                        <li><a href="#" class="text-base text-gray-600 hover:text-red-600">Confidentialité</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 flex justify-between items-center border-t border-gray-200">
+                <p class="text-base text-gray-500">
+                    &copy; 2025 ÉmoFolio. Tous droits réservés.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-red-600"><i data-feather="github" class="h-6 w-6"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-red-600"><i data-feather="twitter" class="h-6 w-6"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        VANTA.WAVES({
+            el: "#vanta-background",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0xdc2626,
+            shininess: 35.00,
+            waveHeight: 15.00,
+            waveSpeed: 0.50,
+            zoom: 0.75
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
